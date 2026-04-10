@@ -1,0 +1,5 @@
+{
+  "name": "Dzika Pomoc",
+  "description": "Aplikacja pomagająca w ratowaniu dzikich zwierząt w Polsce. Instrukcje pierwszej pomocy, mapa ośrodków i baza organizacji.",
+  "requestFramePermissions": ["geolocation"]
+}
